@@ -1,0 +1,10 @@
+#writting sv code
+
+module multiplex
+in a,b,c;
+out out;
+end module
+initial 
+begin
+end
+
